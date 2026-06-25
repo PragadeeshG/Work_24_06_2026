@@ -1,0 +1,18 @@
+create table if not exists custom_compliance_rule_definition(
+rule_id bigint not null,
+rule_code varchar(255) null,
+rule_name varchar(255) null,
+rule_description varchar(255) null,
+rule_category varchar(255) null,
+compliance_framework_ varchar(255) null,
+applicable_entity_type varchar(255) null,
+rule_expression varchar(255) null,
+severity_level varchar(255) null,
+risk_rating varchar(255) null,
+notification_required varchar(255) null,
+effective_from_date varchar(255) null,
+effective_to_date varchar(255) null,
+created_by varchar(255) null,
+created_date varchar(255) null,
+status varchar(255) null,
+constraint custom_compliance_rule_definition_pk primary key(rule_id));
